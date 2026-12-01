@@ -14,7 +14,7 @@
     <junit-jupiter.version>5.10.1</junit-jupiter.version>
     <annotations.version>24.0.1</annotations.version>
     <slf4j.version>2.0.9</slf4j.version>
-    <assertj.version>3.24.2</assertj.version>
+    <assertj.version>3.27.7</assertj.version>
   </properties>
 
   <dependencyManagement>
